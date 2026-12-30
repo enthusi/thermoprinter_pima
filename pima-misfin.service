@@ -1,0 +1,12 @@
+[Unit]
+Description=Misfin GMAP receipt printer
+
+[Service]
+WorkingDirectory=%h/thermoprinter_pima
+ExecStart=%h/thermoprinter_pima/.venv/bin/python -u misfin.py --loop
+Restart=on-failure
+RestartSec=120
+UMask=0077
+
+[Install]
+WantedBy=default.target

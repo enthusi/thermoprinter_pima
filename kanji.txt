@@ -1,0 +1,60 @@
+1|一|一つ|ひとつ|one|りんごを一つください。|One apple, please.|りんごをひとつください。
+2|二|二人|ふたり|two people|二人で映画を見た。|The two of us watched a movie.|ふたりでえいがをみた。
+3|三|三日|みっか|three days|三日休みます。|I'm taking three days off.|みっかやすみます。
+4|四|四月|しがつ|April|四月に日本へ行く。|I'm going to Japan in April.|しがつににほんへいく。
+5|五|五分|ごふん|five minutes|あと五分待って。|Wait five more minutes.|あとごふんまって。
+6|六|六時|ろくじ|six o'clock|六時に起きます。|I get up at six.|ろくじにおきます。
+7|七|七月|しちがつ|July|七月は暑い。|It's hot in July.|しちがつはあつい。
+8|八|八百屋|やおや|greengrocer|八百屋で買った。|I bought it at the greengrocer's.|やおやでかった。
+9|九|九時|くじ|nine o'clock|もう九時です。|It's already nine.|もうくじです。
+10|十|十日|とおか|ten days|十日かかります。|It takes ten days.|とおかかかります。
+11|口|入口|いりぐち|entrance|入口はあそこです。|The entrance is over there.|いりぐちはあそこです。
+12|日|毎日|まいにち|every day|毎日少し読む。|I read a little every day.|まいにちすこしよむ。
+13|月|月|つき|moon|月がきれいですね。|The moon is beautiful, isn't it?|つきがきれいですね。
+14|田|田んぼ|たんぼ|rice field|田んぼに鳥がいる。|There's a bird in the rice field.|たんぼにとりがいる。
+15|目|目|め|eye|目を閉じて。|Close your eyes.|めをとじて。
+16|古|古い|ふるい|old|古い写真を見つけた。|I found an old photo.|ふるいしゃしんをみつけた。
+20|明|明るい|あかるい|bright|この部屋は明るい。|This room is bright.|このへやはあかるい。
+23|品|品物|しなもの|goods|品物が届いた。|The goods have arrived.|しなものがとどいた。
+26|早|早く|はやく|early|今日は早く帰る。|I'm going home early today.|きょうははやくかえる。
+28|世|世界|せかい|world|世界を旅したい。|I want to travel the world.|せかいをたびしたい。
+37|白|白い|しろい|white|白い雲が見える。|I can see white clouds.|しろいくもがみえる。
+38|百|百円|ひゃくえん|100 yen|一つ百円です。|It's 100 yen each.|ひとつひゃくえんです。
+39|中|中|なか|inside|箱の中に何がある？|What's inside the box?|はこのなかになにがある？
+40|千|千円|せんえん|1,000 yen|千円で足りますか。|Is 1,000 yen enough?|せんえんでたりますか。
+41|舌|舌|した|tongue|舌をやけどした。|I burned my tongue.|したをやけどした。
+53|朝|朝|あさ|morning|朝はパンを食べる。|I eat bread in the morning.|あさはぱんをたべる。
+61|見|見る|みる|to look|よく見ると分かる。|Look closely and you'll see.|よくみるとわかる。
+96|町|町|まち|town|静かな町ですね。|It's a quiet town, isn't it?|しずかなまちですね。
+125|光|光|ひかり|light|窓から光が入る。|Light comes in through the window.|まどからひかりがはいる。
+134|川|川|かわ|river|川で泳いだ。|I swam in the river.|かわでおよいだ。
+137|水|水|みず|water|水をください。|Water, please.|みずをください。
+161|土|土曜日|どようび|Saturday|土曜日に会おう。|Let's meet on Saturday.|どようびにあおう。
+173|火|火|ひ|fire|火を消して。|Put out the fire.|ひをけして。
+186|黒|黒い|くろい|black|黒い猫がいる。|There's a black cat.|くろいねこがいる。
+207|木|木|き|tree|木の下で休もう。|Let's rest under the tree.|きのしたでやすもう。
+209|森|森|もり|forest|森を歩きます。|I walk through the forest.|もりをあるきます。
+224|本|本|ほん|book|この本を貸して。|Lend me this book.|このほんをかして。
+287|金|お金|おかね|money|お金を忘れた。|I forgot my money.|おかねをわすれた。
+295|道|道|みち|way|道に迷った。|I lost my way.|みちにまよった。
+304|車|電車|でんしゃ|train|電車が来た。|The train is here.|でんしゃがきた。
+349|書|書く|かく|to write|手紙を書く。|I'm writing a letter.|てがみをかく。
+368|話|話す|はなす|to speak|少し日本語を話す。|I speak a little Japanese.|すこしにほんごをはなす。
+372|読|読む|よむ|to read|何を読むの？|What are you going to read?|なにをよむの？
+397|歩|歩く|あるく|to walk|毎朝歩く。|I walk every morning.|まいあさあるく。
+410|走|走る|はしる|to run|公園で走る。|I run in the park.|こうえんではしる。
+451|雨|雨|あめ|rain|雨が降りそうだ。|It looks like rain.|あめがふりそうだ。
+500|海|海|うみ|sea|海が見えますか。|Can you see the sea?|うみがみえますか。
+830|山|山|やま|mountain|山に登りたい。|I want to climb a mountain.|やまにのぼりたい。
+1038|休|休み|やすみ|day off|明日は休みです。|I have tomorrow off.|あしたはやすみです。
+1115|夜|夜|よる|night|夜は静かだ。|It's quiet at night.|よるはしずかだ。
+1225|雪|雪|ゆき|snow|雪が降っている。|It's snowing.|ゆきがふっている。
+1336|写|写真|しゃしん|photo|写真を撮ってもいい？|May I take a photo?|しゃしんをとってもいい？
+1414|空|空|そら|sky|空が青い。|The sky is blue.|そらがあおい。
+1654|青|青い|あおい|blue|青い花が咲いた。|A blue flower has bloomed.|あおいはながさいた。
+1676|星|星|ほし|star|星がよく見える。|You can see the stars clearly.|ほしがよくみえる。
+1754|聞|聞く|きく|to listen|音楽を聞く。|I listen to music.|おんがくをきく。
+1848|影|影|かげ|shadow|影が長くなった。|The shadow grew longer.|かげがながくなった。
+1890|色|色|いろ|color|どの色が好き？|What color do you like?|どのいろがすき？
+1971|紙|紙|かみ|paper|紙を半分に折る。|I fold the paper in half.|かみをはんぶんにおる。
+2138|駅|駅|えき|station|駅で待っている。|I'm waiting at the station.|えきでまっている。

@@ -1,0 +1,15 @@
+# ~/.config/pima-tools/config.toml
+[printer]
+device = "usb"  # also accepts "fritz.box" and "tcp://192.168.178.1:9100"
+
+[observer]
+lat = 52.52
+lon = 13.405
+height = 35
+timezone = "Europe/Berlin"
+
+[misfin]
+# host = "mail.example.org"
+port = 1958
+cert = "~/.config/pima-tools/client.pem"
+# key = "~/.config/pima-tools/client.key"
